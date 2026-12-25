@@ -1,0 +1,690 @@
+{
+  "17": {
+    "neu": [
+      {
+        "id": "beet",
+        "teil": "beet",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "18": {
+    "neu": [
+      {
+        "id": "Blumen0",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 4.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen1",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 7.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen2",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 11.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "19": {
+    "neu": [
+      {
+        "id": "Fassung3",
+        "teil": "fassade",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG4",
+        "teil": "etage",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen3",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Attika",
+        "teil": "saum",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Zugang",
+        "teil": "pavillon",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Kuppel",
+        "teil": "dom",
+        "x": 0,
+        "y": 0,
+        "z": 20.01,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Lampen",
+        "teil": "paar",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "beet",
+        "teil": "beet",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "20": {
+    "neu": [
+      {
+        "id": "spalier",
+        "teil": "spalier",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "21": {
+    "neu": [
+      {
+        "id": "Mitte0",
+        "teil": "balkon",
+        "x": 0,
+        "y": 0,
+        "z": 4.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte1",
+        "teil": "balkon",
+        "x": 0,
+        "y": 0,
+        "z": 7.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte2",
+        "teil": "balkon",
+        "x": 0,
+        "y": 0,
+        "z": 11.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte3",
+        "teil": "balkon",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "22": {
+    "neu": [
+      {
+        "id": "Fassung4",
+        "teil": "fassade",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG5",
+        "teil": "etage",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen4",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte4",
+        "teil": "balkon",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Attika",
+        "teil": "saum",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Zugang",
+        "teil": "pavillon",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Kuppel",
+        "teil": "dom",
+        "x": 0,
+        "y": 0,
+        "z": 23.21,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Lampen",
+        "teil": "paar",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "beet",
+        "teil": "beet",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "spalier",
+        "teil": "spalier",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "23": {
+    "neu": [
+      {
+        "id": "pergola",
+        "teil": "pergola",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "24": {
+    "neu": [],
+    "versetzt": [],
+    "ersetzt": [
+      {
+        "id": "Mitte0",
+        "teil": "erker",
+        "x": 0,
+        "y": 0,
+        "z": 4.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte1",
+        "teil": "erker",
+        "x": 0,
+        "y": 0,
+        "z": 7.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte2",
+        "teil": "erker",
+        "x": 0,
+        "y": 0,
+        "z": 11.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "25": {
+    "neu": [],
+    "versetzt": [],
+    "ersetzt": [
+      {
+        "id": "Mitte3",
+        "teil": "loggia",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte4",
+        "teil": "loggia",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "26": {
+    "neu": [
+      {
+        "id": "Fassung5",
+        "teil": "fassade",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG6",
+        "teil": "etage",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen5",
+        "teil": "kaesten",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Mitte5",
+        "teil": "loggia",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Attika",
+        "teil": "saum",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Zugang",
+        "teil": "pavillon",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Kuppel",
+        "teil": "dom",
+        "x": 0,
+        "y": 0,
+        "z": 26.41,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Lampen",
+        "teil": "paar",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "beet",
+        "teil": "beet",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "spalier",
+        "teil": "spalier",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "pergola",
+        "teil": "pergola",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "27": {
+    "neu": [
+      {
+        "id": "baeume",
+        "teil": "baeume",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "28": {
+    "neu": [],
+    "versetzt": [],
+    "ersetzt": [
+      {
+        "id": "Blumen0",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 4.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen1",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 7.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen2",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 11.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen3",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 14.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen4",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 17.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blumen5",
+        "teil": "seiten",
+        "x": 0,
+        "y": 0,
+        "z": 20.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "29": {
+    "neu": [
+      {
+        "id": "Terrasse",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Kuppel",
+        "teil": "dom",
+        "x": 0,
+        "y": 0,
+        "z": 27.31,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Lampen",
+        "teil": "paar",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "beet",
+        "teil": "beet",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "spalier",
+        "teil": "spalier",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "pergola",
+        "teil": "pergola",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "baeume",
+        "teil": "baeume",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [
+      {
+        "id": "Zugang",
+        "teil": "staffel",
+        "x": 0,
+        "y": 0,
+        "z": 23.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Dach",
+        "teil": "rand_klein",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Attika",
+        "teil": "saum_klein",
+        "x": 0,
+        "y": 0,
+        "z": 27.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "30": {
+    "neu": [],
+    "versetzt": [],
+    "ersetzt": [
+      {
+        "id": "Kuppel",
+        "teil": "lichtdom",
+        "x": 0,
+        "y": 0,
+        "z": 27.31,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  }
+}

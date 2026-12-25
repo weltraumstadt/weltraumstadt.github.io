@@ -1,0 +1,1458 @@
+{
+  "32": {
+    "neu": [
+      {
+        "id": "Portal",
+        "teil": "portal",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "33": {
+    "neu": [
+      {
+        "id": "Gold1",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 5.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold2",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 9.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold3",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 12.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold4",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 15.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold5",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 18.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold6",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 21.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold7",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 25.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold8",
+        "teil": "gold0",
+        "x": 0,
+        "y": 0,
+        "z": 28.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "34": {
+    "neu": [
+      {
+        "id": "Terrasse9",
+        "teil": "terrasse0",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG9",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "35": {
+    "neu": [
+      {
+        "id": "Rahmen1",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 5.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen2",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 9.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen3",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 12.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen4",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 15.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen5",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 18.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen6",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 21.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen7",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 25.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen8",
+        "teil": "rahmen0",
+        "x": 0,
+        "y": 0,
+        "z": 28.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "36": {
+    "neu": [
+      {
+        "id": "Licht1",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 5.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht2",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 9.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht3",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 12.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht4",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 15.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht5",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 18.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht6",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 21.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht7",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 25.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht8",
+        "teil": "linie0",
+        "x": 0,
+        "y": 0,
+        "z": 28.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "37": {
+    "neu": [
+      {
+        "id": "OG10",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "38": {
+    "neu": [
+      {
+        "id": "Loge9",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Loge10",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "39": {
+    "neu": [
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "40": {
+    "neu": [
+      {
+        "id": "Loge11",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG11",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "41": {
+    "neu": [
+      {
+        "id": "Gold9",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold10",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold11",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "42": {
+    "neu": [
+      {
+        "id": "Rahmen9",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen10",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen11",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "43": {
+    "neu": [
+      {
+        "id": "Loge12",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG12",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold12",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen12",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "44": {
+    "neu": [
+      {
+        "id": "Blende9",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende10",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende11",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende12",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "45": {
+    "neu": [
+      {
+        "id": "Licht9",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht10",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht11",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht12",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "46": {
+    "neu": [
+      {
+        "id": "Loge13",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende13",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG13",
+        "teil": "himmel1",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "47": {
+    "neu": [
+      {
+        "id": "kuppel",
+        "teil": "kuppel",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "48": {
+    "neu": [
+      {
+        "id": "Gold13",
+        "teil": "gold1h",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "49": {
+    "neu": [
+      {
+        "id": "Loge14",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende14",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG14",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold14",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "kuppel",
+        "teil": "kuppel",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "50": {
+    "neu": [
+      {
+        "id": "Rahmen13",
+        "teil": "rahmen1h",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen14",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "51": {
+    "neu": [
+      {
+        "id": "Licht13",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 44.25,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht14",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "52": {
+    "neu": [
+      {
+        "id": "Loge15",
+        "teil": "loge",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Blende15",
+        "teil": "blende",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG15",
+        "teil": "band1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold15",
+        "teil": "gold1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen15",
+        "teil": "rahmen1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht15",
+        "teil": "linie1",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand1",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum1",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "kuppel",
+        "teil": "kuppel",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "53": {
+    "neu": [
+      {
+        "id": "Markise9",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise10",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 34.65,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise11",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 37.85,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise12",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 41.05,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise13",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 45.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise14",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 48.57,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Markise15",
+        "teil": "markise",
+        "x": 0,
+        "y": 0,
+        "z": 51.77,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "54": {
+    "neu": [
+      {
+        "id": "Kranz",
+        "teil": "gesims",
+        "x": 0,
+        "y": 0,
+        "z": 31.45,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "55": {
+    "neu": [
+      {
+        "id": "Terrasse16",
+        "teil": "terrasse1",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "OG16",
+        "teil": "band2",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "kuppel",
+        "teil": "kuppel",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "entfernt": []
+  },
+  "56": {
+    "neu": [
+      {
+        "id": "Fahnen",
+        "teil": "fahnen",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "mast",
+        "teil": "mast",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "57": {
+    "neu": [
+      {
+        "id": "Gold16",
+        "teil": "gold2",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "58": {
+    "neu": [
+      {
+        "id": "OG17",
+        "teil": "bogen2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Gold17",
+        "teil": "gold2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [
+      {
+        "id": "Dach",
+        "teil": "rand2",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Saum",
+        "teil": "saum2",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "bruestung",
+        "teil": "bruestung",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "lichtpaar",
+        "teil": "lichtpaar",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "laterne",
+        "teil": "laterne",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "kuppel",
+        "teil": "kuppel",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "mast",
+        "teil": "mast",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "59": {
+    "neu": [
+      {
+        "id": "Rahmen16",
+        "teil": "rahmen2",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Rahmen17",
+        "teil": "rahmen2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  },
+  "60": {
+    "neu": [
+      {
+        "id": "Licht16",
+        "teil": "linie2",
+        "x": 0,
+        "y": 0,
+        "z": 54.97,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "Licht17",
+        "teil": "linie2",
+        "x": 0,
+        "y": 0,
+        "z": 58.17,
+        "drehung": 0,
+        "groesse": 1
+      },
+      {
+        "id": "spitze",
+        "teil": "spitze",
+        "x": 0,
+        "y": 0,
+        "z": 61.37,
+        "drehung": 0,
+        "groesse": 1
+      }
+    ],
+    "versetzt": [],
+    "ersetzt": [],
+    "entfernt": []
+  }
+}

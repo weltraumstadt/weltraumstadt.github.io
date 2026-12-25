@@ -1,0 +1,110 @@
+[
+  {
+    "id": "Sockel",
+    "teil": "eingang",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Fassung0",
+    "teil": "fassade",
+    "x": 0,
+    "y": 0,
+    "z": 4.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG1",
+    "teil": "etage",
+    "x": 0,
+    "y": 0,
+    "z": 4.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Fassung1",
+    "teil": "fassade",
+    "x": 0,
+    "y": 0,
+    "z": 7.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG2",
+    "teil": "etage",
+    "x": 0,
+    "y": 0,
+    "z": 7.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Fassung2",
+    "teil": "fassade",
+    "x": 0,
+    "y": 0,
+    "z": 11.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG3",
+    "teil": "etage",
+    "x": 0,
+    "y": 0,
+    "z": 11.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Dach",
+    "teil": "rand",
+    "x": 0,
+    "y": 0,
+    "z": 14.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Attika",
+    "teil": "saum",
+    "x": 0,
+    "y": 0,
+    "z": 14.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Zugang",
+    "teil": "pavillon",
+    "x": 0,
+    "y": 0,
+    "z": 14.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Kuppel",
+    "teil": "dom",
+    "x": 0,
+    "y": 0,
+    "z": 16.81,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Lampen",
+    "teil": "paar",
+    "x": 0,
+    "y": 0,
+    "z": 14.25,
+    "drehung": 0,
+    "groesse": 1
+  }
+]

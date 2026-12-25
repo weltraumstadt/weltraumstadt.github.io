@@ -1,0 +1,145 @@
+:root {
+  --nacht: #0f1a33;
+  --nacht-2: #16244a;
+  --nacht-3: #22325e;
+  --creme: #f3e6c8;
+  --creme-2: #cbbf9f;
+  --messing: #c9a24a;
+  --messing-hell: #e2c57a;
+  --tuerkis: #3cc7c0;
+  --rand: rgba(201, 162, 74, 0.35);
+  --rund: 14px;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--nacht);
+  background-image: radial-gradient(120% 60% at 50% 0%, #1d2d5c 0%, var(--nacht) 70%);
+  background-attachment: fixed;
+  color: var(--creme);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+main, .kopf, .fuss { max-width: 560px; margin: 0 auto; padding: 0 16px; }
+
+h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: 0.01em; }
+
+b { color: var(--messing-hell); }
+
+/* Kopf */
+.kopf { padding-top: 18px; padding-bottom: 6px; }
+.marke { display: flex; gap: 12px; align-items: center; }
+.zeichen { width: 40px; height: 40px; flex: none; fill: var(--messing); filter: drop-shadow(0 0 6px rgba(201, 162, 74, 0.45)); }
+.kopf h1 { font-size: 1.4rem; line-height: 1.2; color: var(--creme); }
+.unterzeile { margin: 3px 0 0; color: var(--creme-2); font-size: 0.9rem; }
+.stadt { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.stadt span {
+  background: var(--nacht-2); border: 1px solid var(--rand); border-radius: 999px;
+  padding: 4px 11px; font-size: 0.86rem; color: var(--creme-2);
+}
+.rakete { margin-top: 10px; font-size: 0.84rem; color: var(--creme-2); }
+.balken { height: 8px; border-radius: 99px; background: var(--nacht-3); overflow: hidden; margin-top: 4px; }
+.balken div { height: 100%; width: 0; background: linear-gradient(90deg, var(--tuerkis), var(--messing-hell)); border-radius: 99px; }
+.zeit { margin: 8px 0 0; font-size: 0.8rem; color: #9aa2b8; }
+.kein-stream { margin: 4px 0 0; font-size: 0.86rem; font-weight: 600; color: var(--messing-hell); }
+
+/* Code */
+.code-bereich { margin-top: 16px; }
+label { display: block; font-size: 0.9rem; color: var(--creme-2); margin-bottom: 6px; }
+.codezeile { display: flex; gap: 8px; }
+input[type="text"] {
+  flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; letter-spacing: 0.08em; color: var(--creme);
+  background: var(--nacht-2); border: 1.5px solid var(--rand); border-radius: var(--rund); padding: 12px 14px;
+  outline: none; -webkit-appearance: none; appearance: none;
+}
+input[type="text"]:focus { border-color: var(--tuerkis); box-shadow: 0 0 0 3px rgba(60, 199, 192, 0.18); }
+input::placeholder { color: #7d86a0; letter-spacing: normal; }
+button {
+  font: inherit; cursor: pointer; border-radius: var(--rund); border: 1.5px solid var(--messing);
+  background: var(--messing); color: var(--nacht); font-weight: 700; padding: 0 16px; min-height: 46px;
+}
+.codezeile button { flex: none; }
+button:focus-visible { outline: 3px solid var(--tuerkis); outline-offset: 2px; }
+.hinweis {
+  margin: 12px 0 0; padding: 12px 14px; border-radius: var(--rund); border-left: 4px solid var(--tuerkis);
+  background: rgba(60, 199, 192, 0.09); color: var(--creme); font-size: 0.98rem;
+}
+.neu-nachsehen { margin-top: 10px; }
+
+/* 3D */
+.bereich-3d { margin-top: 16px; scroll-margin-top: 8px; }
+.leinwand {
+  position: relative; height: min(62vh, 560px); min-height: 340px; border-radius: 18px; overflow: hidden;
+  border: 1.5px solid var(--rand); background: var(--nacht-2); touch-action: none;
+}
+.leinwand canvas { display: block; width: 100%; height: 100%; }
+/* Browser ohne WebGL: nur der Satz, die Karte darunter trägt die Werte */
+.leinwand.ohne-3d { height: 140px; min-height: 0; touch-action: auto; }
+.laden {
+  position: absolute; inset: 0; margin: 0; display: grid; place-items: center; text-align: center; padding: 20px;
+  background: rgba(15, 26, 51, 0.82); color: var(--creme); font-weight: 600; z-index: 2;
+}
+.knoepfe { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; gap: 6px; flex-wrap: wrap; z-index: 1; }
+.knoepfe button {
+  min-height: 36px; padding: 0 12px; font-size: 0.86rem; background: rgba(15, 26, 51, 0.78); color: var(--creme);
+  border: 1px solid var(--rand); backdrop-filter: blur(4px);
+}
+.knoepfe #tagnacht { margin-left: auto; border-color: var(--tuerkis); color: var(--tuerkis); }
+.bedienung {
+  position: absolute; bottom: 8px; left: 0; right: 0; margin: 0; padding: 0 8px; text-align: center; font-size: 0.76rem;
+  color: rgba(243, 230, 200, 0.85); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7); pointer-events: none;
+}
+
+/* Karte */
+.karte {
+  margin-top: 14px; background: linear-gradient(180deg, var(--nacht-2), #121f40); border: 1.5px solid var(--rand);
+  border-radius: 18px; padding: 16px;
+}
+.kkopf { display: flex; align-items: center; gap: 12px; }
+.kkopf > div:nth-child(2) { flex: 1; min-width: 0; }
+.kkopf h2 { font-size: 1.3rem; }
+.farbe { width: 22px; height: 46px; border-radius: 8px; flex: none; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.18); }
+.kort { margin: 2px 0 0; color: var(--creme-2); font-size: 0.9rem; overflow-wrap: anywhere; }
+.stufenbox {
+  text-align: center; border: 1.5px solid var(--messing); border-radius: 12px; padding: 4px 10px; min-width: 64px;
+}
+.stufenbox span { display: block; font-size: 0.72rem; color: var(--creme-2); text-transform: uppercase; letter-spacing: 0.08em; }
+.stufenbox b { font-size: 1.6rem; line-height: 1.1; }
+.kwerte { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 0; }
+.kwerte div { background: rgba(15, 26, 51, 0.6); border-radius: 10px; padding: 8px 10px; min-width: 0; }
+.kwerte dt { font-size: 0.76rem; color: var(--creme-2); }
+.kwerte dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.kziel {
+  margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; border-left: 4px solid var(--tuerkis);
+  background: rgba(60, 199, 192, 0.09); display: grid; gap: 1px;
+}
+.kziel span { font-size: 0.76rem; color: var(--creme-2); }
+.kziel b { color: var(--creme); overflow-wrap: anywhere; }
+.kziel small { color: var(--tuerkis); font-size: 0.86rem; }
+.karte h3 { margin-top: 16px; font-size: 1rem; color: var(--messing-hell); }
+.kgrund { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 2px; }
+.kgrund li { display: flex; justify-content: space-between; gap: 10px; padding: 6px 2px; border-bottom: 1px solid rgba(201, 162, 74, 0.14); font-size: 0.93rem; }
+.kgrund li span:last-child { color: var(--creme-2); text-align: right; }
+.kgrund li.hat span:first-child::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--tuerkis); margin-right: 8px; vertical-align: 1px; }
+.kgrund li.fehlt { opacity: 0.55; }
+.kgrund li.fehlt span:first-child::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--creme-2); margin-right: 8px; vertical-align: 1px; box-sizing: border-box; }
+
+.fuss { margin-top: 26px; padding-bottom: 32px; font-size: 0.84rem; color: #a3abc0; }
+.fuss p { margin: 0 0 10px; }
+.links { display: flex; gap: 18px; }
+.links a { color: var(--creme-2); }
+
+@media (min-width: 720px) {
+  .leinwand { height: 560px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+}

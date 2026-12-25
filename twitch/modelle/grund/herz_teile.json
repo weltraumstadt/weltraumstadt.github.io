@@ -1,0 +1,882 @@
+{
+  "1": [
+    {
+      "teil": "sockel",
+      "z": 0
+    }
+  ],
+  "2": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.0
+    }
+  ],
+  "3": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.0
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    }
+  ],
+  "4": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.0
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    }
+  ],
+  "5": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.0
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    }
+  ],
+  "6": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.544
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    }
+  ],
+  "7": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 0.544
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    }
+  ],
+  "8": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 1.088
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    }
+  ],
+  "9": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    }
+  ],
+  "10": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 1.6320000000000001
+    }
+  ],
+  "11": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 1.6320000000000001
+    }
+  ],
+  "12": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 1.6320000000000001
+    },
+    {
+      "teil": "ring",
+      "z": 1.6320000000000001
+    }
+  ],
+  "13": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    }
+  ],
+  "14": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    }
+  ],
+  "15": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    }
+  ],
+  "16": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    },
+    {
+      "teil": "ranke",
+      "z": 0
+    }
+  ],
+  "17": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    },
+    {
+      "teil": "ranke",
+      "z": 0
+    },
+    {
+      "teil": "sonne",
+      "z": 2.176
+    }
+  ],
+  "18": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    },
+    {
+      "teil": "ranke",
+      "z": 0
+    },
+    {
+      "teil": "sonne",
+      "z": 2.176
+    },
+    {
+      "teil": "strahlen",
+      "z": 2.176
+    }
+  ],
+  "19": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    },
+    {
+      "teil": "ranke",
+      "z": 0
+    },
+    {
+      "teil": "sonne",
+      "z": 2.176
+    },
+    {
+      "teil": "strahlen",
+      "z": 2.176
+    },
+    {
+      "teil": "lichtbogen",
+      "z": 2.176
+    }
+  ],
+  "20": [
+    {
+      "teil": "sockel",
+      "z": 0
+    },
+    {
+      "teil": "herz",
+      "z": 2.176
+    },
+    {
+      "teil": "blumen",
+      "z": 0
+    },
+    {
+      "teil": "lampe_l",
+      "z": 0
+    },
+    {
+      "teil": "lampe_r",
+      "z": 0
+    },
+    {
+      "teil": "stufe",
+      "z": 0
+    },
+    {
+      "teil": "band",
+      "z": 0
+    },
+    {
+      "teil": "saeule",
+      "z": 0
+    },
+    {
+      "teil": "fuss",
+      "z": 0
+    },
+    {
+      "teil": "fluegel_l",
+      "z": 2.176
+    },
+    {
+      "teil": "fluegel_r",
+      "z": 2.176
+    },
+    {
+      "teil": "ring",
+      "z": 2.176
+    },
+    {
+      "teil": "kronenfuss",
+      "z": 0
+    },
+    {
+      "teil": "zacken",
+      "z": 2.176
+    },
+    {
+      "teil": "perle",
+      "z": 2.176
+    },
+    {
+      "teil": "ranke",
+      "z": 0
+    },
+    {
+      "teil": "sonne",
+      "z": 2.176
+    },
+    {
+      "teil": "strahlen",
+      "z": 2.176
+    },
+    {
+      "teil": "lichtbogen",
+      "z": 2.176
+    },
+    {
+      "teil": "stern",
+      "z": 2.176
+    }
+  ]
+}

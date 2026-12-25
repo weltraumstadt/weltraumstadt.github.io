@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de" data-zustand="laedt">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-u5sWNT1bDUdn/SksOQUOa9Gx8vdkKNrND1QrKX01FrE='; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://raw.githubusercontent.com/weltraumstadt/weltraumstadt.github.io/stand/stand.json; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1a33">
+  <meta name="description" content="Weltraumstadt auf Twitch: Mit deinem Code aus dem Chat siehst du dein Haus in 3D.">
+  <title>Dein Haus in der Weltraumstadt</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9a24a' d='M16 3l3.2 8.6L28 12l-6.9 5.6L23.5 27 16 21.8 8.5 27l2.4-9.4L4 12l8.8-.4z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/stil.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three-0.160.0/build/three.module.min.js" } }</script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="kopf">
+    <div class="marke">
+      <svg class="zeichen" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.2 8.6L28 12l-6.9 5.6L23.5 27 16 21.8 8.5 27l2.4-9.4L4 12l8.8-.4z"/></svg>
+      <div>
+        <h1>Dein Haus in der Weltraumstadt</h1>
+        <p class="unterzeile">Mitmach-Spiel im Stream auf Twitch</p>
+      </div>
+    </div>
+    <div class="stadt" id="stadt" aria-label="Stadt in Zahlen" hidden></div>
+    <div class="rakete" id="rakete" hidden>
+      <span>Funken-Rakete <b id="rakete-wert"></b></span>
+      <div class="balken"><div id="rakete-balken"></div></div>
+    </div>
+    <p class="zeit" id="zeit" hidden></p>
+    <p class="kein-stream" id="kein-stream" hidden>Gerade läuft kein Stream.</p>
+  </header>
+
+  <main>
+    <section class="code-bereich">
+      <form id="codeform" autocomplete="off" novalidate>
+        <label for="code">Dein Code</label>
+        <div class="codezeile">
+          <input id="code" type="text" placeholder="10 Zeichen" spellcheck="false" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go">
+          <button type="submit">Haus zeigen</button>
+        </div>
+      </form>
+      <p id="hinweis" class="hinweis" aria-live="polite">Stand wird geladen</p>
+      <button type="button" id="neu-nachsehen" class="neu-nachsehen" hidden>Jetzt neu nachsehen</button>
+      <noscript><p class="hinweis">Diese Seite braucht JavaScript.</p></noscript>
+    </section>
+
+    <section id="bereich-3d" class="bereich-3d" hidden>
+      <div id="leinwand" class="leinwand">
+        <p id="laden" class="laden">Haus wird geladen</p>
+        <div class="knoepfe">
+          <button type="button" id="blick-ganz">Ganzes Haus</button>
+          <button type="button" id="blick-garten">Garten</button>
+          <button type="button" id="tagnacht" aria-pressed="false">Nacht</button>
+        </div>
+        <p class="bedienung">Ziehen dreht, zwei Finger oder Mausrad zoomen</p>
+      </div>
+    </section>
+
+    <section id="karte" class="karte" hidden>
+      <div class="kkopf">
+        <span class="farbe" aria-hidden="true"></span>
+        <div>
+          <h2>Dein Haus</h2>
+          <p class="kort"></p>
+        </div>
+        <div class="stufenbox"><span>Stufe</span><b class="kstufe"></b></div>
+      </div>
+      <dl class="kwerte"></dl>
+      <p class="kziel" hidden></p>
+      <h3>Dein Grundstück</h3>
+      <ul class="kgrund"></ul>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <p>Diese Seite zeigt nur Spieldaten zu deinem Code. Dein Name und dein Twitch-Konto stehen hier nicht. Den Link hat Bruno im Chat geschickt, dort konnten ihn alle sehen. Mit <b>SEITE AUS</b> im Chat nimmst du dein Haus von dieser Seite. Mit <b>ENTFERNEN</b> und danach <b>ENTFERNEN JA</b> löschst du dein Haus ganz.</p>
+    <p class="links"><a href="../mitmachen-twitch.html">Mitmachen</a><a href="../datenschutz-twitch.html">Datenschutz</a></p>
+  </footer>
+</body>
+</html>

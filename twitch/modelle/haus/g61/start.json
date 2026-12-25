@@ -1,0 +1,326 @@
+[
+  {
+    "id": "Lobby",
+    "teil": "lobby",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG1",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 5.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG2",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 9.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Terrasse3",
+    "teil": "terrasse0",
+    "x": 0,
+    "y": 0,
+    "z": 12.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende3",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 12.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG3",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 12.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende4",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 15.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG4",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 15.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende5",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 18.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG5",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 18.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende6",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 21.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG6",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 21.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende7",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 25.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG7",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 25.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende8",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 28.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG8",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 28.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende9",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG9",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende10",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 34.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG10",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 34.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende11",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 37.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG11",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 37.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Blende12",
+    "teil": "blende",
+    "x": 0,
+    "y": 0,
+    "z": 41.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG12",
+    "teil": "band1",
+    "x": 0,
+    "y": 0,
+    "z": 41.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG13",
+    "teil": "technik1",
+    "x": 0,
+    "y": 0,
+    "z": 44.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Terrasse14",
+    "teil": "terrasse1",
+    "x": 0,
+    "y": 0,
+    "z": 47.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG14",
+    "teil": "himmel2",
+    "x": 0,
+    "y": 0,
+    "z": 47.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG15",
+    "teil": "band2",
+    "x": 0,
+    "y": 0,
+    "z": 51.77,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG16",
+    "teil": "band2",
+    "x": 0,
+    "y": 0,
+    "z": 54.97,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG17",
+    "teil": "band2",
+    "x": 0,
+    "y": 0,
+    "z": 58.17,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG18",
+    "teil": "band2",
+    "x": 0,
+    "y": 0,
+    "z": 61.37,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Dach",
+    "teil": "rand2",
+    "x": 0,
+    "y": 0,
+    "z": 64.57,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "deck",
+    "teil": "deck",
+    "x": 0,
+    "y": 0,
+    "z": 64.57,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "gel",
+    "teil": "gel",
+    "x": 0,
+    "y": 0,
+    "z": 64.57,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "kappe",
+    "teil": "kappe",
+    "x": 0,
+    "y": 0,
+    "z": 64.57,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Krone",
+    "teil": "pfeiler3",
+    "x": 0,
+    "y": 0,
+    "z": 64.9,
+    "drehung": 0,
+    "groesse": 1
+  }
+]

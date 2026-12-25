@@ -1,0 +1,191 @@
+[
+  {
+    "id": "Lobby",
+    "teil": "lobby",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent1",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 5.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG1",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 5.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent2",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 9.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG2",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 9.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent3",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 12.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG3",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 12.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent4",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 15.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG4",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 15.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent5",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 18.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG5",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 18.65,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent6",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 21.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG6",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 21.85,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent7",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 25.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG7",
+    "teil": "band0",
+    "x": 0,
+    "y": 0,
+    "z": 25.05,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Akzent8",
+    "teil": "akzent",
+    "x": 0,
+    "y": 0,
+    "z": 28.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "OG8",
+    "teil": "technik0",
+    "x": 0,
+    "y": 0,
+    "z": 28.25,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "Dach",
+    "teil": "rand0",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "bruestung",
+    "teil": "bruestung",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "lichtpaar",
+    "teil": "lichtpaar",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  },
+  {
+    "id": "laterne",
+    "teil": "laterne",
+    "x": 0,
+    "y": 0,
+    "z": 31.45,
+    "drehung": 0,
+    "groesse": 1
+  }
+]
