@@ -1,0 +1,312 @@
+{
+ "hinweis": "Erzeugt von werkzeuge/katalog_bauen.py, nicht von Hand ändern.",
+ "gruppen": [
+  {
+   "id": "chat",
+   "titel": "Im Chat",
+   "saetze": [
+    "Schreib das Wort einfach in den Chat. Jede Nachricht gibt 20 Baupunkte.",
+    "Es gibt noch mehr Befehle, die Tafel im Stream zeigt sie der Reihe nach."
+   ],
+   "eintraege": [
+    {
+     "text": "einziehen",
+     "kopf": "HAUS"
+    },
+    {
+     "text": "Bautrupp am Haus",
+     "kopf": "BAUEN"
+    },
+    {
+     "text": "Pflanze gießen",
+     "kopf": "GIESSEN",
+     "teil": "baum"
+    },
+    {
+     "text": "Nachbarn besuchen",
+     "kopf": "BESUCH"
+    },
+    {
+     "text": "3 Aufgaben am Tag",
+     "kopf": "MISSION"
+    },
+    {
+     "text": "10 Minuten arbeiten",
+     "kopf": "JOB"
+    },
+    {
+     "text": "Mond-Expedition",
+     "kopf": "FLUG",
+     "teil": "steine"
+    },
+    {
+     "text": "Fische fangen",
+     "kopf": "ANGELN",
+     "teil": "teich"
+    },
+    {
+     "text": "am Grill",
+     "kopf": "KOCHEN",
+     "teil": "kueche"
+    },
+    {
+     "text": "Gartenteile",
+     "kopf": "BAUMARKT",
+     "teil": "pool"
+    },
+    {
+     "text": "Training",
+     "kopf": "SPORT",
+     "teil": "sport"
+    },
+    {
+     "text": "Einkauf",
+     "kopf": "EINKAUFEN"
+    },
+    {
+     "text": "Runde gehen",
+     "kopf": "SPAZIEREN"
+    },
+    {
+     "text": "neues Outfit",
+     "kopf": "OUTFIT"
+    },
+    {
+     "text": "näher zur Stadtmitte",
+     "kopf": "UMZUG"
+    },
+    {
+     "text": "Stand deines Hauses",
+     "kopf": "INFO"
+    }
+   ]
+  },
+  {
+   "id": "kanalpunkte",
+   "titel": "Kanalpunkte",
+   "saetze": [
+    "Belohnungen gibt es nur, solange das Spiel läuft und nicht pausiert ist."
+   ],
+   "eintraege": [
+    {
+     "text": "Bringt der Stadt 100 Funken: der Stadtbau wächst um 100, mit Haus bekommst du 100 Baupunkte. Höchstens 10 je Person und Stream.",
+     "kopf": "Weltraumstadt: Energie für die Stadt",
+     "zusatz": "200 Kanalpunkte"
+    },
+    {
+     "text": "Dein Haus bekommt die nächste Farbe der Reihe. Gibt 50 Baupunkte. Höchstens 5 je Person und Stream. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Neue Farbe für mein Haus",
+     "zusatz": "500 Kanalpunkte",
+     "teil": "farbe"
+    },
+    {
+     "text": "Herzen schweben über deinem Haus. Gibt 50 Baupunkte. Höchstens 5 je Person und Stream. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Herzen über meinem Haus",
+     "zusatz": "300 Kanalpunkte"
+    },
+    {
+     "text": "Dein Haus funkelt rosa. Gibt 50 Baupunkte. Höchstens 5 je Person und Stream. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Luftkuss für mein Haus",
+     "zusatz": "300 Kanalpunkte"
+    },
+    {
+     "text": "Bruno schickt eine Lichtshow über dein Viertel. Gibt 100 Baupunkte. Höchstens 2 je Person und Stream und alle 2 Minuten. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Lichtshow über meinem Viertel",
+     "zusatz": "1.500 Kanalpunkte"
+    },
+    {
+     "text": "Ein kleiner Roboter kommt an dein Haus, bis 3 Stück. Gibt 100 Baupunkte. Höchstens 1 je Person und Stream. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Roboter für mein Haus",
+     "zusatz": "3.000 Kanalpunkte",
+     "teil": "bot"
+    },
+    {
+     "text": "Fest in deinem Viertel: 60 Sekunden lang +20 für jedes Haus dort. Gibt 100 Baupunkte. Höchstens 4 je Stream und alle 5 Minuten. Wer noch kein Haus hat, zieht ein.",
+     "kopf": "Weltraumstadt: Fest in meinem Viertel",
+     "zusatz": "5.000 Kanalpunkte"
+    }
+   ]
+  },
+  {
+   "id": "folgen",
+   "titel": "Follow und Raid",
+   "saetze": [],
+   "eintraege": [
+    {
+     "text": "Wer neu folgt, bekommt einmal 300 Baupunkte."
+    },
+    {
+     "text": "Raid: Fest und Bonusrunde"
+    }
+   ]
+  },
+  {
+   "id": "abo",
+   "titel": "Abo",
+   "saetze": [],
+   "eintraege": [
+    {
+     "text": "Abo: Treue-Statue wächst, 5.000 Baupunkte",
+     "zusatz": "Stufe 1 und Prime",
+     "teil": "statue"
+    },
+    {
+     "text": "Stufe 2: 10.000 Baupunkte"
+    },
+    {
+     "text": "Stufe 3: 25.000 Baupunkte"
+    },
+    {
+     "text": "Probe-Abo: Lichtshow"
+    },
+    {
+     "text": "Abo verschenken: Herzregen fürs Viertel"
+    }
+   ]
+  },
+  {
+   "id": "bits",
+   "titel": "Bits",
+   "saetze": [
+    "Jedes Bit gibt 10 Baupunkte. Mit einem Wort wählst du die Wirkung.",
+    "Schreib das Wort mit in die Nachricht, in der du Bits schickst.",
+    "Ohne Wort: Bautrupp baut dein Haus weiter.",
+    "SCHICHT, WACHE, LADEN und ALARM kann der Streamer abschalten, dann baut der Bautrupp dein Haus weiter.",
+    "Alles wirkt nur in der Weltraumstadt im Stream. Baupunkte haben keinen Geldwert."
+   ],
+   "eintraege": [
+    {
+     "text": "Neue Hausfarbe, reihum",
+     "kopf": "FARBE",
+     "zusatz": "ab 1 Bit",
+     "teil": "farbe"
+    },
+    {
+     "text": "Herzen über deinem Haus",
+     "kopf": "HERZ",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "Dein Haus funkelt rosa",
+     "kopf": "KUSS",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "Lichter über dem Viertel, 20 Sekunden",
+     "kopf": "SHOW",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "Kleiner Bot am Haus, bis 3 Stück",
+     "kopf": "ROBO",
+     "zusatz": "ab 1 Bit",
+     "teil": "bot"
+    },
+    {
+     "text": "+5 für alle Aktiven, 60 Sekunden",
+     "kopf": "CLUB",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "5 Minuten Arbeit, +10 je Minute",
+     "kopf": "SCHICHT",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "Wachdrohne: 10 Minuten Schutz vor Meteoriten",
+     "kopf": "WACHE",
+     "zusatz": "ab 1 Bit"
+    },
+    {
+     "text": "Rover vor dem Haus, bis 4 Stück",
+     "kopf": "ROVER",
+     "zusatz": "ab 5 Bits",
+     "teil": "rover"
+    },
+    {
+     "text": "Eigener Laden am Haus, 5 Stufen",
+     "kopf": "LADEN",
+     "zusatz": "ab 5 Bits",
+     "teil": "laden"
+    },
+    {
+     "text": "Garten am Haus, 5 Stufen",
+     "kopf": "BLUMEN",
+     "zusatz": "ab 10 Bits",
+     "teil": "garten"
+    },
+    {
+     "text": "+20 für jedes Haus im Viertel, 60 Sekunden",
+     "kopf": "FEST",
+     "zusatz": "ab 10 Bits"
+    },
+    {
+     "text": "30 Sekunden zählt alles mehrfach",
+     "kopf": "TURBO",
+     "zusatz": "ab 10 Bits"
+    },
+    {
+     "text": "Dieb-Alarm: Die Stadt fängt den Dieb, Helfer bekommen +20",
+     "kopf": "ALARM",
+     "zusatz": "ab 10 Bits"
+    },
+    {
+     "text": "Kleiner Drache als Haustier, bleibt für immer",
+     "kopf": "DRAGO",
+     "zusatz": "ab 10 Bits",
+     "teil": "drache"
+    },
+    {
+     "text": "Sofort die nächste Stufe",
+     "kopf": "HOCH",
+     "zusatz": "ab 100 Bits"
+    },
+    {
+     "text": "Zweithaus am Stadtrand, einmal je Person, danach nur Baupunkte",
+     "kopf": "URKUNDE",
+     "zusatz": "ab 100 Bits"
+    },
+    {
+     "text": "Großes Fest für alle: Turbo mal 5 und das Goldene Haus",
+     "kopf": "UNIVERSUM",
+     "zusatz": "ab 1.000 Bits"
+    }
+   ]
+  },
+  {
+   "id": "dienst",
+   "titel": "Wörter für dich",
+   "saetze": [],
+   "eintraege": [
+    {
+     "text": "zeigt die wichtigsten Befehle im Bild. Die anderen zeigt die Tafel im Stream der Reihe nach.",
+     "kopf": "HILFE"
+    },
+    {
+     "text": "Bruno antwortet im Chat mit der Adresse deines Hauses auf dieser Seite.",
+     "kopf": "SEITE"
+    },
+    {
+     "text": "nimmt dein Haus von dieser Seite. Dein Haus im Spiel bleibt.",
+     "kopf": "SEITE AUS"
+    },
+    {
+     "text": "Bruno antwortet dir nicht mehr, und dein Name wird weder gezeigt noch gesagt. Mitspielen kannst du weiter.",
+     "kopf": "STUMM"
+    },
+    {
+     "text": "hebt STUMM wieder auf.",
+     "kopf": "LAUT"
+    },
+    {
+     "text": "zeigt im Bild, wo der Datenschutz-Text steht.",
+     "kopf": "DATENSCHUTZ"
+    },
+    {
+     "text": "danach ENTFERNEN JA: Dein Haus und alle deine Spieldaten werden gelöscht.",
+     "kopf": "ENTFERNEN"
+    }
+   ]
+  }
+ ]
+}

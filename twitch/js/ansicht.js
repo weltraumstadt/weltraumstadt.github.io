@@ -1,4 +1,5 @@
-// 3D-Ansicht eines Grundstücks mit three.js. Materialien wie im Spiel (scripts/welt2/codex_gebaeude.gd):
+// 3D-Ansicht mit three.js: ein Grundstück (Mein Haus, Muster) oder das Podest der drei größten Häuser, immer auf derselben
+// Zeichenfläche, die zwischen den Ansichten umzieht. Materialien wie im Spiel (scripts/welt2/codex_gebaeude.gd):
 // leuchtende Stoffe nach Namen, Metall glänzt, "Lack" bekommt die Farbe des Bewohners.
 import * as THREE from 'three';
 import { GLTFLoader } from '../vendor/three-0.160.0/examples/jsm/loaders/GLTFLoader.js';
@@ -6,6 +7,7 @@ import { OrbitControls } from '../vendor/three-0.160.0/examples/jsm/controls/Orb
 import { RoomEnvironment } from '../vendor/three-0.160.0/examples/jsm/environments/RoomEnvironment.js';
 import { mergeGeometries } from '../vendor/three-0.160.0/examples/jsm/utils/BufferGeometryUtils.js';
 import { GRUND } from './konfig.js';
+import { zahl } from './hilfen.js';
 
 // Selbst leuchtende Stoffe und ihr Anteil an der vollen Leuchtstärke (wie im Spiel)
 const LEUCHTEN = { Leuchte: 1.0, Leuchtlinie: 0.8, Fenster: 0.55, Frucht_Schnitt: 0.6, Lichtrippe: 0.9, Flutlicht: 1.2,
@@ -28,7 +30,7 @@ export class Ansicht {
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-    huelle.appendChild(this.renderer.domElement);
+    huelle.prepend(this.renderer.domElement);
 
     this.szene = new THREE.Scene();
     this.kamera = new THREE.PerspectiveCamera(40, 1, 0.5, 2000);
@@ -45,7 +47,10 @@ export class Ansicht {
     this.vorlagen = new Map();   // url -> Promise<Object3D> (jede Datei nur einmal laden)
     this.stoffe = new Map();     // Stoffname -> gemeinsames Material
     this.inhalt = new THREE.Group();
-    this.szene.add(this.inhalt);
+    this.boden = new THREE.Group();   // Rasen, Weg, Straße (nicht beim Podest)
+    this.szene.add(this.inhalt, this.boden);
+    this.podest = null;               // Bühne und Tippflächen des Podests
+    this.beiTipp = null;              // bekommt den Index des angetippten Hauses
 
     this.#licht();
     this.#boden();
@@ -53,8 +58,10 @@ export class Ansicht {
     this.setNacht(false);
 
     this.zeichnen = true;
-    new ResizeObserver(() => this.#groesse()).observe(huelle);
+    this.waechter = new ResizeObserver(() => this.#groesse());
+    this.waechter.observe(huelle);
     this.#groesse();
+    this.#tippen();
     const schleife = () => {
       requestAnimationFrame(schleife);
       if (document.hidden) return;
@@ -70,6 +77,31 @@ export class Ansicht {
   }
 
   neuZeichnen() { this.zeichnen = true; }
+
+  // Zeichenfläche in einen anderen Kasten der Seite hängen
+  umziehen(huelle) {
+    if (huelle === this.huelle) return;
+    this.waechter.unobserve(this.huelle);
+    this.huelle = huelle;
+    huelle.prepend(this.renderer.domElement);
+    this.waechter.observe(huelle);
+    this.#groesse();
+  }
+
+  // Tippen (ohne Ziehen) auf ein Haus des Podests
+  #tippen() {
+    const flaeche = this.renderer.domElement;
+    let von = null;
+    flaeche.addEventListener('pointerdown', (e) => { von = [e.clientX, e.clientY]; });
+    flaeche.addEventListener('pointerup', (e) => {
+      if (!this.podest || !this.beiTipp || !von || Math.hypot(e.clientX - von[0], e.clientY - von[1]) > 8) return;
+      const r = flaeche.getBoundingClientRect();
+      const strahl = new THREE.Raycaster();
+      strahl.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2), this.kamera);
+      const treffer = strahl.intersectObjects(this.podest.felder, false)[0];
+      if (treffer) this.beiTipp(treffer.object.userData.index);
+    });
+  }
 
   #groesse() {
     const w = this.huelle.clientWidth || 1;
@@ -100,7 +132,7 @@ export class Ansicht {
       m.rotation.x = -Math.PI / 2;
       m.position.set(x, y, z);
       m.receiveShadow = true;
-      this.szene.add(m);
+      this.boden.add(m);
       this.bodenStoffe.push(m.material);
       return m;
     };
@@ -149,33 +181,32 @@ export class Ansicht {
     return k;
   }
 
-  setNacht(nacht) {
-    this.nacht = nacht;
+  setNacht(nacht) { this.#stimmung(nacht ? 'nacht' : 'tag'); }
+
+  // Licht und Himmel: tag, nacht oder podest (dunkler Himmel wie die Seite, Häuser hell angestrahlt)
+  #stimmung(art) {
+    this.nacht = art === 'nacht';
+    this.dunkel = art !== 'tag';
     if (!this.kuppel) this.kuppel = this.#himmelKuppel();
-    const farben = nacht ? ['#060b20', '#22336a'] : ['#6fa8e0', '#e6e3d6'];
-    this.kuppel.material.uniforms.oben.value.set(farben[0]);
-    this.kuppel.material.uniforms.horizont.value.set(farben[1]);
-    this.szene.fog = new THREE.Fog(farben[1], 160, 700);
-    if (nacht) {
-      this.himmel.color.set(0x5d72b8);
-      this.himmel.groundColor.set(0x10141f);
-      this.himmel.intensity = 0.32;
-      this.sonne.color.set(0x9fb6ff);
-      this.sonne.intensity = 0.4;
-      this.renderer.toneMappingExposure = 1.0;
-    } else {
-      this.himmel.color.set(0xdfe9ff);
-      this.himmel.groundColor.set(0x5a6a48);
-      this.himmel.intensity = 1.0;
-      this.sonne.color.set(0xfff1dc);
-      this.sonne.intensity = 2.3;
-      this.renderer.toneMappingExposure = 1.0;
-    }
+    const s = {
+      tag: { oben: '#6fa8e0', horizont: '#e6e3d6', himmel: 0xdfe9ff, unten: 0x5a6a48, hell: 1.0, sonne: 0xfff1dc, stark: 2.3 },
+      nacht: { oben: '#060b20', horizont: '#22336a', himmel: 0x5d72b8, unten: 0x10141f, hell: 0.32, sonne: 0x9fb6ff, stark: 0.4 },
+      podest: { oben: '#0b1430', horizont: '#24407c', himmel: 0xbfd0ff, unten: 0x24335f, hell: 0.9, sonne: 0xfff1dc, stark: 1.9 },
+    }[art];
+    this.kuppel.material.uniforms.oben.value.set(s.oben);
+    this.kuppel.material.uniforms.horizont.value.set(s.horizont);
+    this.szene.fog = new THREE.Fog(s.horizont, 160, 700);
+    this.himmel.color.set(s.himmel);
+    this.himmel.groundColor.set(s.unten);
+    this.himmel.intensity = s.hell;
+    this.sonne.color.set(s.sonne);
+    this.sonne.intensity = s.stark;
     this.#nebel();
-    this.sterne.visible = nacht;
+    this.sterne.visible = this.dunkel;
+    this.umgebungslicht = { tag: 0.8, nacht: 0.25, podest: 0.55 }[art];
     for (const [name, m] of this.stoffe) this.#stoffNachTageszeit(name, m);
-    for (const m of this.bodenStoffe) m.envMapIntensity = nacht ? 0.12 : 0.6;
-    this.mittellinie.material.emissive.set(nacht ? 0x3a3628 : 0x000000);
+    for (const m of this.bodenStoffe) m.envMapIntensity = this.nacht ? 0.12 : 0.6;
+    this.mittellinie.material.emissive.set(this.nacht ? 0x3a3628 : 0x000000);
     this.neuZeichnen();
   }
 
@@ -187,9 +218,9 @@ export class Ansicht {
   }
 
   #stoffNachTageszeit(name, m) {
-    if (LEUCHTEN[name] !== undefined) m.emissiveIntensity = (this.nacht ? LEUCHT_NACHT : LEUCHT_TAG) * LEUCHTEN[name];
+    if (LEUCHTEN[name] !== undefined) m.emissiveIntensity = (this.nacht ? LEUCHT_NACHT : this.dunkel ? 1.1 : LEUCHT_TAG) * LEUCHTEN[name];
     else if (name === 'Wasser') m.emissiveIntensity = this.nacht ? 3.0 : 1.0;
-    m.envMapIntensity = this.nacht ? 0.25 : 0.8;
+    m.envMapIntensity = this.umgebungslicht;
   }
 
   // Ein gemeinsames Material je Codex-Name (alle Modelle teilen es)
@@ -236,36 +267,159 @@ export class Ansicht {
     return this.vorlagen.get(url);
   }
 
-  // platzierungen: aus montage.js. Gibt die Ladezeit in ms zurück.
-  async zeige(platzierungen, farbe) {
-    const t0 = performance.now();
-    this.farbe = farbe;
-    const lack = this.stoffe.get('Lack');
-    if (lack) lack.color.set(farbe);
+  // Lädt alle Modelle einer Liste aus montage.js und stellt sie als Gruppe auf.
+  async #aufstellen(platzierungen) {
     const urls = [...new Set(platzierungen.map((p) => p.url))];
     await Promise.all(urls.map((u) => this.#vorlage(u)));
-    const neu = new THREE.Group();
+    const gruppe = new THREE.Group();
     for (const p of platzierungen) {
-      const v = await this.#vorlage(p.url);
-      const k = v.clone(true);       // teilt Geometrie und Material
+      const k = (await this.#vorlage(p.url)).clone(true);   // teilt Geometrie und Material
       k.position.set(...p.pos);
       k.rotation.y = p.drehY || 0;
       k.scale.setScalar(p.groesse || 1);
-      neu.add(k);
+      k.userData.nah = !!p.nah;
+      gruppe.add(k);
     }
-    const fertig = this.#zusammenfassen(neu);
+    return gruppe;
+  }
+
+  #inhaltTauschen(neu) {
     this.szene.remove(this.inhalt);
     this.inhalt.traverse((o) => { if (o.isMesh && o.userData.eigen) o.geometry.dispose(); });
-    this.inhalt = fertig;
-    this.szene.add(fertig);
+    this.inhalt = neu;
+    this.szene.add(neu);
+  }
+
+  // Ein Grundstück zeigen. Teile mit nah: true bestimmen den Blick (Muster). gilt() sagt nach dem Laden, ob der Auftrag
+  // noch der jüngste ist; sonst bleibt alles, wie es ist, und das Ergebnis ist false.
+  async zeige(platzierungen, farbe, gilt) {
+    const neu = await this.#aufstellen(platzierungen);
+    if (!gilt()) return false;
+    this.#podestWeg();
+    this.farbe = farbe;
+    const lack = this.stoffe.get('Lack');
+    if (lack) lack.color.set(farbe);
+    this.#inhaltTauschen(this.#zusammenfassen(neu));
     this.rahmen = new THREE.Box3().setFromObject(neu);
     const [x0, x1, y0, y1] = GRUND.bereich;
     this.rahmen.union(new THREE.Box3(new THREE.Vector3(x0, 0, -y1), new THREE.Vector3(x1, 0.5, -y0)));
+    const nah = neu.children.filter((k) => k.userData.nah);
+    this.nahRahmen = nah.length ? nah.reduce((box, k) => box.union(new THREE.Box3().setFromObject(k)), new THREE.Box3()) : null;
     this.#schatten();
     this.#grenzen();
+    this.ansicht(this.nahRahmen ? 'nah' : 'ganz', true);
+    return true;
+  }
+
+  // Podest: bis zu drei Häuser { teile, farbe, platz }, das vorderste in der Mitte. Jedes Haus wird in seine Säule eingepasst, darum
+  // stehen auch ein kleines Haus und ein Hochhaus gut nebeneinander.
+  async zeigePodest(haeuser, gilt) {
+    const gruppen = await Promise.all(haeuser.map((h) => this.#aufstellen(h.teile)));
+    if (!gilt()) return false;
+    this.#podestWeg();
+    this.boden.visible = false;
+    this.#stimmung('podest');
+    const alles = new THREE.Group();
+    const buehne = new THREE.Group();
+    const felder = [];
+    const stoff = (farbe, rau = 0.7) => new THREE.MeshStandardMaterial({ color: farbe, roughness: rau, envMapIntensity: 0.5 });
+    const netz = (geometrie, material, x, y, z) => {
+      const m = new THREE.Mesh(geometrie, material);
+      m.position.set(x, y, z);
+      m.castShadow = m.receiveShadow = true;
+      buehne.add(m);
+      return m;
+    };
+    netz(new THREE.CylinderGeometry(21, 21.6, 0.8, 72), stoff(0x1b2c5c), 0, -0.4, 0);
+    const ring = netz(new THREE.TorusGeometry(21, 0.16, 8, 96), stoff(0x6fd3f2), 0, 0.05, 0);
+    ring.rotation.x = Math.PI / 2;
+    ring.material.emissive.set(0x6fd3f2);
+    const boxen = gruppen.map((g) => new THREE.Box3().setFromObject(g));
+    const hoechstes = Math.max(...boxen.map((b) => b.max.y - b.min.y));
+    gruppen.forEach((gruppe, i) => {
+      const x = [0, -11.6, 11.6][i];
+      const sockel = [4.6, 3, 1.9][i];
+      const box = boxen[i];
+      const mass = box.getSize(new THREE.Vector3());
+      // Das höchste Haus füllt die Säule, niedrigere bleiben sichtbar niedriger
+      const s = Math.min(9.6 / Math.max(mass.x, mass.z), (26 * (mass.y / hoechstes) ** 0.6) / mass.y);
+      gruppe.position.set(x, sockel - box.min.y * s, 0);
+      gruppe.scale.setScalar(s);
+      gruppe.rotation.y = -0.45;
+      // Jedes Haus hat seine eigene Hausfarbe
+      const lack = this.stoffe.get('Lack')?.clone();
+      if (lack) {
+        lack.color.set(haeuser[i].farbe);
+        gruppe.traverse((o) => { if (o.isMesh && o.material.name === 'Lack') o.material = lack; });
+      }
+      alles.add(gruppe);
+      netz(new THREE.BoxGeometry(11, sockel, 11), stoff([0xffab3d, 0xaebbd8, 0xd98a5b][i]), x, sockel / 2, 0);
+      const schild = this.#platzSchild(haeuser[i].platz, sockel * 0.9, 10);
+      schild.position.set(x, sockel / 2, 5.52);
+      buehne.add(schild);
+      const feld = new THREE.Mesh(new THREE.BoxGeometry(11.6, 34, 11), new THREE.MeshBasicMaterial());
+      feld.position.set(x, 17, 0);
+      feld.visible = false;           // nur zum Antippen
+      feld.userData.index = i;
+      buehne.add(feld);
+      felder.push(feld);
+    });
+    this.#inhaltTauschen(this.#zusammenfassen(alles));
+    this.szene.add(buehne);
+    this.podest = { buehne, felder };
+    // Breite fest (drei Säulen, passend zu den Namen darunter), Höhe nach dem höchsten Haus
+    const oben = new THREE.Box3().setFromObject(this.inhalt).max.y + 0.4;
+    this.rahmen = new THREE.Box3(new THREE.Vector3(-17.4, 0, -5.5), new THREE.Vector3(17.4, oben, 5.5));
+    this.#schatten();
+    this.#steuerungFuer(true);
+    this.#grenzen();
     this.ansicht('ganz', true);
-    this.neuZeichnen();
-    return performance.now() - t0;
+    return true;
+  }
+
+  // Platz auf dem Sockel, auf eine kleine Leinwand gemalt (keine Bilddatei). Lange Zahlen werden breiter, höchstens so breit
+  // wie der Sockel, dann im Ganzen kleiner.
+  #platzSchild(platz, hoehe, breiteMax) {
+    const text = zahl(platz);
+    const schrift = 'bold 116px Bahnschrift, "DIN Alternate", "Arial Narrow", Arial, sans-serif';
+    const c = document.createElement('canvas');
+    const z = c.getContext('2d');
+    z.font = schrift;
+    c.width = Math.max(128, Math.ceil(z.measureText(text).width) + 12);
+    c.height = 128;
+    z.font = schrift;             // eine neue Breite setzt die Leinwand zurück
+    z.textAlign = 'center';
+    z.textBaseline = 'middle';
+    z.fillStyle = '#0b1430';
+    z.fillText(text, c.width / 2, 70);
+    const bild = new THREE.CanvasTexture(c);
+    bild.colorSpace = THREE.SRGBColorSpace;
+    const breite = Math.min(breiteMax, hoehe * c.width / 128);
+    const schild = new THREE.Mesh(new THREE.PlaneGeometry(breite, breite * 128 / c.width), new THREE.MeshBasicMaterial({ map: bild, transparent: true }));
+    schild.name = 'Platz ' + text;
+    return schild;
+  }
+
+  #podestWeg() {
+    this.boden.visible = true;
+    if (!this.podest) return;
+    this.szene.remove(this.podest.buehne);
+    this.podest.buehne.traverse((o) => {
+      if (!o.isMesh) return;
+      o.geometry.dispose();
+      if (o.material.map) o.material.map.dispose();
+      o.material.dispose();
+    });
+    this.podest = null;
+    this.#steuerungFuer(false);
+  }
+
+  // Am Podest dreht nur Ziehen zur Seite; Hochwischen und Mausrad rollen die Seite weiter.
+  #steuerungFuer(podest) {
+    this.steuerung.enableZoom = !podest;
+    this.steuerung.minAzimuthAngle = podest ? -0.9 : -Infinity;
+    this.steuerung.maxAzimuthAngle = podest ? 0.9 : Infinity;
+    this.renderer.domElement.style.touchAction = podest ? 'pan-y' : 'none';
   }
 
   // Alle Teile mit gleichem Stoff zu einem Netz zusammenfassen: wenige Zeichenaufrufe statt Hunderte (Handy).
@@ -321,12 +475,12 @@ export class Ansicht {
   }
 
   // Ziel und Abstand, bei denen alle acht Ecken des Rahmens ins Bild passen (Rand für Knöpfe und Hinweis)
-  #einpassen(box, polGrad, aziGrad) {
+  #einpassen(box, polGrad, aziGrad, hochAnteil = 0.84, breitAnteil = 0.92) {
     const dir = Ansicht.richtung(polGrad, aziGrad);
     const rechts = new THREE.Vector3(0, 1, 0).cross(dir).normalize();
     const hoch = dir.clone().cross(rechts).normalize();
-    const tv = Math.tan(THREE.MathUtils.degToRad(this.kamera.fov) / 2) * 0.84;   // oben Knöpfe, unten Hinweis
-    const th = Math.tan(THREE.MathUtils.degToRad(this.kamera.fov) / 2) * this.kamera.aspect * 0.92;
+    const tv = Math.tan(THREE.MathUtils.degToRad(this.kamera.fov) / 2) * hochAnteil;   // oben Knöpfe, unten Hinweis
+    const th = Math.tan(THREE.MathUtils.degToRad(this.kamera.fov) / 2) * this.kamera.aspect * breitAnteil;
     const ziel = box.getCenter(new THREE.Vector3());
     const ecken = [];
     for (let i = 0; i < 8; i++) ecken.push(new THREE.Vector3(i & 1 ? box.max.x : box.min.x, i & 2 ? box.max.y : box.min.y, i & 4 ? box.max.z : box.min.z));
@@ -357,9 +511,9 @@ export class Ansicht {
     // Niedrige Häuser steiler von oben (das breite Grundstück füllt dann das Hochformat), hohe flacher
     const h = this.rahmen.max.y;
     const pol = h > 40 ? 76 : h > 20 ? 62 : 52;
-    this.ganzBlick = this.#einpassen(this.rahmen, pol, 24);
+    this.ganzBlick = this.podest ? this.#einpassen(this.rahmen, 80, 0, 0.98, 1) : this.#einpassen(this.rahmen, pol, 24);
     const ganz = this.ganzBlick.abstand;
-    this.steuerung.minDistance = 7;
+    this.steuerung.minDistance = this.nahRahmen && !this.podest ? 3 : 7;
     this.steuerung.maxDistance = ganz * 1.6;
     this.ganzAbstand = ganz;
     this.kamera.far = Math.max(2000, ganz * 8);
@@ -371,6 +525,10 @@ export class Ansicht {
   #polGrenze() {
     const minPol = THREE.MathUtils.degToRad(8);
     this.steuerung.minPolarAngle = minPol;
+    if (this.podest) {
+      this.steuerung.minPolarAngle = this.steuerung.maxPolarAngle = THREE.MathUtils.degToRad(80);
+      return;
+    }
     const d = this.kamera.position.distanceTo(this.steuerung.target);
     if (d < 0.5) { this.steuerung.maxPolarAngle = Math.PI / 2; return; }
     const ty = this.steuerung.target.y;
@@ -378,7 +536,7 @@ export class Ansicht {
     this.steuerung.maxPolarAngle = Math.max(minPol + 0.01, Math.min(Math.acos(c), THREE.MathUtils.degToRad(96)));
   }
 
-  // Blickziele: "ganz" (ganzes Haus mit Grundstück) oder "garten" (Vorgarten nah)
+  // Blickziele: "ganz" (ganzes Haus mit Grundstück), "garten" (Vorgarten nah) oder "nah" (Teil eines Musters)
   ansicht(art, sofort = false) {
     if (!this.rahmen) return;
     let blick = this.ganzBlick;
@@ -387,6 +545,10 @@ export class Ansicht {
       const [x0, x1, y0] = GRUND.bereich;
       const vorn = new THREE.Box3(new THREE.Vector3(x0, 0, 2), new THREE.Vector3(x1, 3, -y0));
       blick = this.#einpassen(vorn, 50, 14);
+    }
+    if (art === 'nah') {
+      // Etwas Luft um das Teil, damit man sieht, wo es auf dem Grundstück steht
+      blick = this.#einpassen(this.nahRahmen.clone().expandByScalar(0.6), 66, 26, 0.7, 0.92);
     }
     const ziel = blick.ziel.clone();
     const pos = blick.dir.clone().multiplyScalar(blick.abstand).add(ziel);

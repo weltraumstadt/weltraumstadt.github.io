@@ -14,6 +14,25 @@ export const GRUND = {
   drache2_x: 1.954,                      // zweiter Drache (lieferung_26/BERICHT.md)
 };
 
-// Grenzen der Stufen (Format STAND_FORMAT_TWITCH.md)
+// Grenzen der Stufen (Format STAND_FORMAT_3.md)
 export const STUFEN_MAX = { garten: 5, baum: 10, kueche: 10, laden: 5, herz: 20, mine: 6, rover: 4, steine: 7, drache: 2 };
 export const BOTS = ['antenne', 'tuch', 'giesskanne'];
+
+// Muster für „In 3D ansehen“ (Ansicht Mitmachen): ein kleines Haus mit genau diesem Teil. felder wie im Stand,
+// nah: Modelle, auf die der Blick geht (leer = ganzes Grundstück).
+export const MUSTER_HAUS = { level: 12, farbe: '#ffab3d' };
+export const MUSTER = {
+  farbe: { titel: 'Neue Hausfarbe', felder: { farbe: '#8a4fc8' }, nah: [] },
+  bot: { titel: 'Bot am Haus', felder: { bot: 'antenne' }, nah: ['bot_antenne'] },
+  rover: { titel: 'Rover vor dem Haus', felder: { rover: 4 }, nah: ['rover'] },
+  laden: { titel: 'Eigener Laden', felder: { laden: 5 }, nah: ['laden_5', 'ladenschild'] },
+  garten: { titel: 'Garten am Haus', felder: { garten: 5 }, nah: ['garten_5', 'gartentor'] },
+  drache: { titel: 'Kleiner Drache', felder: { drache: 1 }, nah: ['nest', 'drache'] },
+  statue: { titel: 'Treue-Statue', felder: { herz: 20 }, nah: ['herz_'] },
+  baum: { titel: 'Großer Baum', felder: { baum: 10 }, nah: ['baum_10'] },
+  teich: { titel: 'Angelteich', felder: { teich: true }, nah: ['angelteich'] },
+  kueche: { titel: 'Küche und Grill', felder: { kueche: 10 }, nah: ['kueche_10'] },
+  pool: { titel: 'Pool', felder: { pool: true }, nah: ['pool', 'liege', 'sonnenschirm'] },
+  sport: { titel: 'Sportecke', felder: { sport: true }, nah: ['sportecke'] },
+  steine: { titel: 'Mondsteine', felder: { steine: 7 }, nah: ['mondstein_'] },
+};
